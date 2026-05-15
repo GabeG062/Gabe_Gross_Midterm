@@ -1,0 +1,11 @@
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/ProfessorClasses/bin/Debug/net10.0/ProfessorClasses.deps.json
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/ProfessorClasses/bin/Debug/net10.0/ProfessorClasses.dll
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/ProfessorClasses/bin/Debug/net10.0/ProfessorClasses.pdb
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/ProfessorClasses/obj/Debug/net10.0/ProfessorClasses.GeneratedMSBuildEditorConfig.editorconfig
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/ProfessorClasses/obj/Debug/net10.0/ProfessorClasses.AssemblyInfoInputs.cache
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/ProfessorClasses/obj/Debug/net10.0/ProfessorClasses.AssemblyInfo.cs
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/ProfessorClasses/obj/Debug/net10.0/ProfessorClasses.csproj.CoreCompileInputs.cache
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/ProfessorClasses/obj/Debug/net10.0/ProfessorClasses.dll
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/ProfessorClasses/obj/Debug/net10.0/refint/ProfessorClasses.dll
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/ProfessorClasses/obj/Debug/net10.0/ProfessorClasses.pdb
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/ProfessorClasses/obj/Debug/net10.0/ref/ProfessorClasses.dll

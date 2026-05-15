@@ -1,0 +1,8 @@
+{
+  "runtimeOptions": {
+    "additionalProbingPaths": [
+      "/home/starman062/.dotnet/store/|arch|/|tfm|",
+      "/home/starman062/.nuget/packages"
+    ]
+  }
+}

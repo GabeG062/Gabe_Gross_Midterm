@@ -1,0 +1,14 @@
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Palindrome/obj/Debug/net10.0/Palindrome.GeneratedMSBuildEditorConfig.editorconfig
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Palindrome/obj/Debug/net10.0/Palindrome.AssemblyInfoInputs.cache
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Palindrome/obj/Debug/net10.0/Palindrome.AssemblyInfo.cs
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Palindrome/obj/Debug/net10.0/Palindrome.csproj.CoreCompileInputs.cache
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Palindrome/bin/Debug/net10.0/Palindrome
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Palindrome/bin/Debug/net10.0/Palindrome.deps.json
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Palindrome/bin/Debug/net10.0/Palindrome.runtimeconfig.json
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Palindrome/bin/Debug/net10.0/Palindrome.dll
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Palindrome/bin/Debug/net10.0/Palindrome.pdb
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Palindrome/obj/Debug/net10.0/Palindrome.dll
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Palindrome/obj/Debug/net10.0/refint/Palindrome.dll
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Palindrome/obj/Debug/net10.0/Palindrome.pdb
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Palindrome/obj/Debug/net10.0/Palindrome.genruntimeconfig.cache
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Palindrome/obj/Debug/net10.0/ref/Palindrome.dll

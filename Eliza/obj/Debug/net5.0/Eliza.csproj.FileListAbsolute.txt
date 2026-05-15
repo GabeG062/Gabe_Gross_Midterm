@@ -1,0 +1,15 @@
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Eliza/bin/Debug/net5.0/Eliza
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Eliza/bin/Debug/net5.0/Eliza.deps.json
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Eliza/bin/Debug/net5.0/Eliza.runtimeconfig.json
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Eliza/bin/Debug/net5.0/Eliza.runtimeconfig.dev.json
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Eliza/bin/Debug/net5.0/Eliza.dll
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Eliza/bin/Debug/net5.0/Eliza.pdb
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Eliza/obj/Debug/net5.0/Eliza.GeneratedMSBuildEditorConfig.editorconfig
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Eliza/obj/Debug/net5.0/Eliza.AssemblyInfoInputs.cache
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Eliza/obj/Debug/net5.0/Eliza.AssemblyInfo.cs
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Eliza/obj/Debug/net5.0/Eliza.csproj.CoreCompileInputs.cache
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Eliza/obj/Debug/net5.0/Eliza.dll
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Eliza/obj/Debug/net5.0/refint/Eliza.dll
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Eliza/obj/Debug/net5.0/Eliza.pdb
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Eliza/obj/Debug/net5.0/Eliza.genruntimeconfig.cache
+/home/starman062/RiderProjects/midterm_master/Midterm_Core5/Eliza/obj/Debug/net5.0/ref/Eliza.dll
